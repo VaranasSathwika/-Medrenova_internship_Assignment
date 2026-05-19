@@ -21,6 +21,8 @@ Thumbs.db
 # Large raw datasets and generated data (to keep archive size < 1MB)
 pipeline/ipl_json.zip
 dashboard/src/data/ipl_data.json
+*.zip
+
 
 # Local env files
 .env
